@@ -13,7 +13,7 @@ A passionate Full Stack developer from Philippines
 ⚡ Fun fact I think I'm funny and Corny
 
 Connect with me:
-reyndoming
+myko xiren
 
 Languages and Tools:
 bootstrap csharp css3 dotnet figma flutter html5 java javascript laravel mongodb mssql mysql nodejs python react reactnative tailwind
